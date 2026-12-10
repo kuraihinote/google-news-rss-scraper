@@ -42,7 +42,11 @@
         "authentication": "apifyApi",
         "resource": "Actors",
         "operation": "Run actor and get dataset",
-        "actorId": "viable_crewel~google-news-rss-scraper",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "K6g7qhvjPDgzS2gEH"
+        },
         "actorInputMode": "json",
         "customBody": "{\n  \"queries\": [\n    \"\\\"artificial intelligence\\\"\"\n  ],\n  \"language\": \"en\",\n  \"country\": \"US\",\n  \"resolvePublisherUrls\": true,\n  \"onlyNewArticles\": true\n}"
       },
