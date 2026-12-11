@@ -66,7 +66,7 @@ curl -X POST "https://api.apify.com/v2/acts/viable_crewel~google-news-rss-scrape
 
 | Field | Type | Description |
 |---|---|---|
-| `queries` | array | Keywords to search on Google News, one per line. Google search operators work: "exact phrase", OR, -exclude, site:reuters.com, intitle:word. |
+| `queries` | array | Give at least one of queries, topics or feedUrls. Keywords to search on Google News, one per line. Google search operators work: "exact phrase", OR, -exclude, s… |
 | `topics` | array | Optional. Google News sections to read: TOP (top stories), WORLD, NATION, BUSINESS, TECHNOLOGY, ENTERTAINMENT, SCIENCE, SPORTS, HEALTH. |
 | `feedUrls` | array | Optional. Any RSS, Atom, RDF or JSON Feed URL, e.g. https://hnrss.org/frontpage. A website or blog address also works when the site advertises its feed. Google … |
 | `language` | string | Language code of the Google News edition, e.g. en, de, fr, es, pt-BR, ja. |
